@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LOY-Media | Facebook Ads & Content That Convert</title>
+  <!-- Tailwind CSS + Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100 transition-colors">
+    <div class="container mx-auto px-5 lg:px-8 py-4 flex justify-between items-center">
+      <a href="#" data-nav="home" class="flex items-center space-x-2 nav-link">
+        <div class="w-8 h-8 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-lg flex items-center justify-center shadow-md">
+          <i class="fas fa-bolt text-white text-sm"></i>
+        </div>
+        <span class="font-extrabold text-2xl tracking-tight">LOY-<span class="text-indigo-600">Media</span></span>
+      </a>
+      <nav class="hidden md:flex space-x-8 font-medium">
+        <a href="#" data-nav="home" class="nav-link text-gray-700 hover:text-indigo-600 transition">Home</a>
+        <a href="#" data-nav="services" class="nav-link text-gray-700 hover:text-indigo-600 transition">Services</a>
+        <a href="#" data-nav="portfolio" class="nav-link text-gray-700 hover:text-indigo-600 transition">Portfolio</a>
+        <a href="#" data-nav="about" class="nav-link text-gray-700 hover:text-indigo-600 transition">About</a>
+        <a href="#" data-nav="contact" class="nav-link text-gray-700 hover:text-indigo-600 transition">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="darkModeToggle" class="p-2 rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200 transition">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="#" data-nav="contact" class="hidden md:inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-semibold shadow-md transition nav-link">Get a Quote</a>
+        <button id="menuBtn" class="md:hidden text-gray-700 text-2xl"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-5 pb-5 pt-2 flex flex-col space-y-4">
+      <a href="#" data-nav="home" class="nav-link text-gray-800">Home</a>
+      <a href="#" data-nav="services" class="nav-link text-gray-800">Services</a>
+      <a href="#" data-nav="portfolio" class="nav-link text-gray-800">Portfolio</a>
+      <a href="#" data-nav="about" class="nav-link text-gray-800">About</a>
+      <a href="#" data-nav="contact" class="nav-link text-gray-800">Contact</a>
+      <a href="#" data-nav="contact" class="bg-indigo-600 text-white text-center py-2 rounded-full">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <div id="home" class="section active">
+      <section class="relative bg-gradient-to-br from-indigo-50 via-white to-purple-50 py-20 md:py-28">
+        <div class="container mx-auto px-5 lg:px-8 text-center md:text-left flex flex-col md:flex-row items-center gap-12">
+          <div class="flex-1 space-y-6">
+            <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-1 rounded-full">📢 Facebook & Content Experts</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold">We Create Content & Run Ads That Make Your Brand Stand Out</h1>
+            <p class="text-lg md:text-xl text-gray-600">From creative design to video production and Facebook Ads management, we boost your business growth.</p>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+              <a href="#" data-nav="contact" class="nav-link bg-indigo-600 hover:bg-indigo-700 text-white px-7 py-3 rounded-full font-semibold shadow-lg flex items-center gap-2"><i class="fas fa-chart-line"></i> Boost My Business</a>
+              <a href="#" data-nav="portfolio" class="nav-link border-2 border-indigo-600 text-indigo-700 hover:bg-indigo-50 px-7 py-3 rounded-full font-semibold flex items-center gap-2"><i class="fas fa-eye"></i> View Our Work</a>
+            </div>
+          </div>
+          <div class="flex-1 flex justify-center"><div class="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-2xl"><img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Creative content" class="object-cover w-full h-full"></div></div>
+        </div>
+      </section>
+      <section class="py-20 bg-white"><div class="container mx-auto px-5 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold">What We Do</h2><div class="w-20 h-1 bg-indigo-500 mx-auto mt-3 rounded-full"></div></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6"><div class="bg-gray-50 p-5 rounded-2xl shadow-sm hover-lift text-center"><div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fab fa-facebook-f text-2xl text-indigo-700"></i></div><h3 class="text-xl font-bold mb-2">📱 Facebook Ads</h3><p class="text-gray-600">Boost posts, manage campaigns, target audience & optimize ROI.</p></div><div class="bg-gray-50 p-5 rounded-2xl shadow-sm hover-lift text-center"><div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-palette text-2xl text-indigo-700"></i></div><h3 class="text-xl font-bold mb-2">🎨 Creative Design</h3><p class="text-gray-600">Posters, Branding, Social Media graphics</p></div><div class="bg-gray-50 p-5 rounded-2xl shadow-sm hover-lift text-center"><div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-video text-2xl text-indigo-700"></i></div><h3 class="text-xl font-bold mb-2">🎬 Video Production</h3><p class="text-gray-600">Editing & Motion Graphics</p></div><div class="bg-gray-50 p-5 rounded-2xl shadow-sm hover-lift text-center"><div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-camera-retro text-2xl text-indigo-700"></i></div><h3 class="text-xl font-bold mb-2">📸 Photography</h3><p class="text-gray-600">Product & Event</p></div><div class="bg-gray-50 p-5 rounded-2xl shadow-sm hover-lift text-center"><div class="w-14 h-14 bg-indigo-100 rounded-xl flex items-center justify-center mx-auto mb-4"><i class="fas fa-bullhorn text-2xl text-indigo-700"></i></div><h3 class="text-xl font-bold mb-2">📢 Promotion</h3><p class="text-gray-600">Multi‑channel campaigns + Boost</p></div></div></div></section>
+      <section class="py-20 bg-gray-50"><div class="container mx-auto px-5 lg:px-8"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold">Our Latest Projects</h2></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"><div class="bg-white rounded-xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-56 w-full object-cover"><div class="p-4"><h3 class="font-bold">Facebook Ad Campaign</h3><p class="text-sm text-gray-500">+230% ROAS for Local Cafe</p></div></div><div class="bg-white rounded-xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/66134/pexels-photo-66134.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-56 w-full object-cover"><div class="p-4"><h3 class="font-bold">SolarX Launch Film</h3><p class="text-sm text-gray-500">Video Production</p></div></div><div class="bg-white rounded-xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/2253879/pexels-photo-2253879.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-56 w-full object-cover"><div class="p-4"><h3 class="font-bold">Phnom Penh Lookbook</h3><p class="text-sm text-gray-500">Photography</p></div></div><div class="bg-white rounded-xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-56 w-full object-cover"><div class="p-4"><h3 class="font-bold">StreetEats Boost</h3><p class="text-sm text-gray-500">FB Ads + Promotion</p></div></div><div class="bg-white rounded-xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-56 w-full object-cover"><div class="p-4"><h3 class="font-bold">Fintech Explainer</h3><p class="text-sm text-gray-500">Motion Design</p></div></div><div class="bg-white rounded-xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-56 w-full object-cover"><div class="p-4"><h3 class="font-bold">Artisan Collective</h3><p class="text-sm text-gray-500">Brand Story</p></div></div></div></div></section>
+      <section class="py-20 bg-white"><div class="container mx-auto px-5 lg:px-8 flex flex-col lg:flex-row gap-12"><div class="flex-1"><h2 class="text-3xl font-bold">Why Choose LOY-Media</h2><p class="mt-4 text-gray-600">We combine creativity, Facebook Ads expertise, and local market knowledge to deliver real growth.</p><div class="grid grid-cols-2 gap-4 mt-8"><div><i class="fas fa-chart-simple text-indigo-600"></i> Facebook Blueprint</div><div><i class="fas fa-bolt text-indigo-600"></i> Fast delivery</div><div><i class="fas fa-gem text-indigo-600"></i> High-quality visuals</div><div><i class="fas fa-tag text-indigo-600"></i> Affordable packages</div></div></div><div class="flex-1"><img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=800" class="rounded-2xl shadow-xl object-cover w-full h-80"></div></div></section>
+      <section class="py-20 bg-gradient-to-r from-indigo-700 to-purple-700 text-white text-center"><div class="container"><h2 class="text-3xl md:text-4xl font-bold">Let's boost your brand together.</h2><p class="mt-4 text-indigo-100">Facebook Ads, content creation, and more — get a free consultation.</p><a href="#" data-nav="contact" class="nav-link inline-block mt-6 bg-white text-indigo-700 px-8 py-3 rounded-full font-bold shadow-lg">Contact Us Now</a></div></section>
+    </div>
+
+    <!-- SERVICES -->
+    <div id="services" class="section"><div class="py-20 bg-white"><div class="container mx-auto px-5 lg:px-8"><h1 class="text-4xl font-bold text-center">Our Creative & Marketing Services</h1><p class="text-center text-gray-600 mt-2 max-w-2xl mx-auto">From Facebook Ads management to stunning visuals</p><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10 mt-16"><div class="p-6 bg-gray-50 rounded-2xl shadow-sm hover-lift"><i class="fab fa-facebook-f text-4xl text-indigo-600 mb-4"></i><h3 class="text-2xl font-bold">Facebook Ads Manager</h3><p class="mt-2 text-gray-600">Boost posts, run conversion campaigns, retargeting, A/B testing, and analytics. We handle everything to maximize ROI.</p></div><div class="p-6 bg-gray-50 rounded-2xl shadow-sm hover-lift"><i class="fas fa-palette text-4xl text-indigo-600 mb-4"></i><h3 class="text-2xl font-bold">Creative Design</h3><p class="mt-2 text-gray-600">Logos, posters, social media graphics, and complete branding systems.</p></div><div class="p-6 bg-gray-50 rounded-2xl shadow-sm hover-lift"><i class="fas fa-video text-4xl text-indigo-600 mb-4"></i><h3 class="text-2xl font-bold">Video Production</h3><p class="mt-2 text-gray-600">Commercials, explainer videos, editing, motion graphics, and animation.</p></div><div class="p-6 bg-gray-50 rounded-2xl shadow-sm hover-lift"><i class="fas fa-camera text-4xl text-indigo-600 mb-4"></i><h3 class="text-2xl font-bold">Photography</h3><p class="mt-2 text-gray-600">Product photography, corporate headshots, events, and lookbooks.</p></div><div class="p-6 bg-gray-50 rounded-2xl shadow-sm hover-lift"><i class="fas fa-chart-line text-4xl text-indigo-600 mb-4"></i><h3 class="text-2xl font-bold">Promotion & Boosting</h3><p class="mt-2 text-gray-600">Multi-channel ad campaigns, social media strategy, and local SEO.</p></div><div class="p-6 bg-gray-50 rounded-2xl shadow-sm hover-lift"><i class="fas fa-headset text-4xl text-indigo-600 mb-4"></i><h3 class="text-2xl font-bold">Consultation</h3><p class="mt-2 text-gray-600">Content strategy, brand audit, and creative direction.</p></div></div></div></div></div>
+
+    <!-- PORTFOLIO -->
+    <div id="portfolio" class="section"><div class="py-20 bg-gray-50"><div class="container mx-auto px-5 lg:px-8"><h1 class="text-4xl font-bold text-center">Our Work</h1><p class="text-center text-gray-600 mb-12">Real projects, real impact — including FB ad results</p><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"><div class="rounded-xl overflow-hidden shadow-lg bg-white"><img src="https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-64 w-full object-cover"><div class="p-4"><h3 class="font-bold">FB Ads: Urban Brew</h3><p>+150% engagement, lower cost per lead</p></div></div><div class="rounded-xl overflow-hidden shadow-lg bg-white"><img src="https://images.pexels.com/photos/66134/pexels-photo-66134.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-64 w-full object-cover"><div class="p-4"><h3 class="font-bold">Launch Film</h3><p>SolarX Energy</p></div></div><div class="rounded-xl overflow-hidden shadow-lg bg-white"><img src="https://images.pexels.com/photos/2253879/pexels-photo-2253879.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-64 w-full object-cover"><div class="p-4"><h3 class="font-bold">Lookbook</h3><p>Phnom Penh Style</p></div></div><div class="rounded-xl overflow-hidden shadow-lg bg-white"><img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-64 w-full object-cover"><div class="p-4"><h3 class="font-bold">Boost Campaign</h3><p>StreetEats: +300% reach</p></div></div><div class="rounded-xl overflow-hidden shadow-lg bg-white"><img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-64 w-full object-cover"><div class="p-4"><h3 class="font-bold">Explainer Video</h3><p>Fintech App</p></div></div><div class="rounded-xl overflow-hidden shadow-lg bg-white"><img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=600" class="h-64 w-full object-cover"><div class="p-4"><h3 class="font-bold">Brand Story</h3><p>Artisan Collective</p></div></div></div></div></div></div>
+
+    <!-- ABOUT -->
+    <div id="about" class="section"><div class="py-20 bg-white"><div class="container mx-auto px-5 lg:px-8"><div class="max-w-3xl mx-auto text-center"><h1 class="text-4xl font-bold">Who We Are</h1><p class="text-gray-600 mt-4 text-lg">LOY-Media is a creative & digital marketing agency based in Phnom Penh. We specialize in Facebook Ads, video production, and branding to help local businesses grow online.</p></div><div class="grid md:grid-cols-3 gap-8 mt-16"><div class="text-center"><img src="./daro.jpg" class="w-40 h-40 rounded-full mx-auto object-cover shadow-lg"><h3 class="mt-4 text-xl font-bold">Daro</h3><p class="text-indigo-600">Founder & Video Editor </p></div><div class="text-center"><img src="./vireak.jpg" class="w-40 h-40 rounded-full mx-auto object-cover shadow-lg"><h3 class="mt-4 text-xl font-bold">Vi Reak</h3><p class="text-indigo-600">Ads manger&Photographer</p></div><div class="text-center"><img src="./Theavorn.JPG" class="w-40 h-40 rounded-full mx-auto object-cover shadow-lg"><h3 class="mt-4 text-xl font-bold">Theavorn</h3><p class="text-indigo-600">Assistant</p></div></div><div class="mt-20 bg-gray-50 p-8 rounded-2xl"><h2 class="text-2xl font-bold text-center">Our Mission</h2><p class="text-center text-gray-700 mt-3 max-w-2xl mx-auto">Empower local brands with high-impact content and data-driven Facebook advertising. We deliver measurable results.</p></div></div></div></div>
+
+    <!-- CONTACT - Telegram via username (no token) -->
+    <div id="contact" class="section">
+      <div class="py-20 bg-gray-50">
+        <div class="container mx-auto px-5 lg:px-8 max-w-4xl">
+          <h1 class="text-4xl font-bold text-center">Let's Boost Your Business</h1>
+          <p class="text-center text-gray-600 mb-12">Fill the form — you'll be redirected to Telegram to send your message directly to our team.</p>
+          <form id="contactForm" class="bg-white p-8 rounded-2xl shadow-md">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div><label class="block font-semibold mb-2">Full Name *</label><input type="text" id="name" class="w-full border border-gray-300 rounded-lg p-3" required></div>
+              <div><label class="block font-semibold mb-2">Email *</label><input type="email" id="email" class="w-full border border-gray-300 rounded-lg p-3" required></div>
+            </div>
+            <div class="mt-4"><label class="block font-semibold mb-2">Phone (optional)</label><input type="tel" id="phone" class="w-full border border-gray-300 rounded-lg p-3"></div>
+            <div class="mt-4"><label class="block font-semibold mb-2">Your Message / Project Details *</label><textarea id="message" rows="5" class="w-full border border-gray-300 rounded-lg p-3" required placeholder="I need Facebook Ads management / Video production / Design ..."></textarea></div>
+            <div class="mt-6"><button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-lg transition shadow-md"><i class="fab fa-telegram mr-2"></i> Send via Telegram (No Token)</button></div>
+            <p id="formFeedback" class="mt-4 text-center text-green-600 hidden"></p>
+            <p id="formError" class="mt-2 text-center text-red-500 hidden"></p>
+          </form>
+          <div class="mt-12 text-center">
+            <p class="text-gray-600"><i class="fab fa-telegram mr-2"></i> Our Telegram username: <strong class="text-indigo-600">@LOYMedia_support</strong></p>
+            <p class="mt-2"><i class="fas fa-phone-alt mr-2"></i> +855 87579737</p>
+            <p class="mt-2"><i class="fas fa-map-marker-alt mr-2"></i> Battambang, Cambodia</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+    <div class="container mx-auto px-5 lg:px-8">
+      <div class="flex flex-wrap justify-between items-center gap-6">
+        <div class="flex items-center space-x-2"><div class="w-8 h-8 bg-indigo-500 rounded-lg flex items-center justify-center"><i class="fas fa-bolt text-white"></i></div><span class="font-bold text-xl text-white">LOY-<span class="text-indigo-400">Media</span></span></div>
+        <div class="flex space-x-6 text-2xl">
+          <a href="https://facebook.com" target="_blank" class="social-icon text-gray-400 hover:text-blue-500"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://tiktok.com" target="_blank" class="social-icon text-gray-400 hover:text-white"><i class="fab fa-tiktok"></i></a>
+          <a href="https://t.me/LOYMedia_support" target="_blank" class="social-icon text-gray-400 hover:text-sky-500"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+        <p class="text-sm text-gray-500">© 2026 LOY-Media — Facebook Ads & Creative Studio</p>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-6 text-center text-xs text-gray-500"><span>📍 Battambang, Cambodia | 📧 hello@loymedia.com</span></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
